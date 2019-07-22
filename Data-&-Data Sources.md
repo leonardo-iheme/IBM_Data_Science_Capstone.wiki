@@ -6,7 +6,7 @@ Since the region of interest (ROI) has been narrowed down to Beşiktaş and Kad�
 * The average price of residential rent at each neighborhood
 
 ## Geographical Data
-To locate the neighborhoods, I leveraged on Google Maps API and the Open [Street maps project](https://www.openstreetmap.org). The information obtained from the respective sources are as follows:
+To locate the neighborhoods, I leveraged on Google Maps API and the [Open Street maps project](https://www.openstreetmap.org). The information obtained from the respective sources are as follows:
 * Google maps: coordinates as longitude and latitude pairs
 * Open street maps: neighborhood boundaries as polygon coordinates which were then converted to *geojson* files using an API provided by [geojson.io](http://geojson.io/)
 
