@@ -1,4 +1,5 @@
 # Where to Coffee Like an Istanbul Local
+![Coffee in Istanbul](https://petergreenberg.com/wp-content/uploads/2012/12/IMG_9318.jpg)
 In this post, I will outline the steps I took to discover similar and dissimilar coffee-neighborhoods in Istanbul locals' favorite districts.
 
 As part of my IBM data science course project, I was made to come up with a problem and find a solution to it by gathering, exploring and analyzing location data. Being a lover of Istanbul and coffee, I decided to come up with something that strides the two subjects.
