@@ -12,5 +12,5 @@ To locate the neighborhoods, I leveraged on Google Maps API and the [Open Street
 
 ## 2.3 Location Data
 The list of coffee shops was obtained by querying [foursquare](https://foursquare.com/) through the API. As I use a free tier account, the results of my queries were limited in some cases.
-***
+## 
 The features which will be extracted from the data include the **number of coffee shops per neighborhood, the average distance from the center of the neighborhood to the seaside, the estimated number of people served by a coffee shop in each neighborhood, and the socioeconomic status of each neighborhood**. With the extracted features, exploratory as well as inferential data analysis will be carried out. Finally, the neighborhoods will be clustered using machine learning.
